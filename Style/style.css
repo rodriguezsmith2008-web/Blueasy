@@ -2,12 +2,13 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family:  'Raleway', sans-serif;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 300;
 }
 
 header {
     display: grid;
-    width: 100vw;
+    width: 100%;
     height: 600px;
     background-image: url(../Assest/images/Fondo.png);
     grid-template-rows: 15% 85%;
@@ -16,16 +17,22 @@ header {
 }
 
 nav {
+    padding: 0 10%;
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 40% 60%;
     background: rgba(0, 0, 0, 0.541);
     text-align: center;
     align-content: center;
 }
 
+nav .h1 {
+    text-align: left;
+}
+
 nav h1 {
     color: white;
     font-size: 100%;
+
 }
 
 nav h1 .color {
@@ -35,8 +42,12 @@ nav h1 .color {
 nav a {
     text-decoration: none;
     color: white;
-    font-size: 50%;
-    margin-right: 25px;
+    font-size: 60%;
+    margin-right: 30px;
+}
+
+nav .enlaces {
+    text-align: right;
 }
 
 
@@ -46,47 +57,425 @@ nav .enlaces .color {
     padding: 4px 8px;
 }
 
-.text {
+header .text {
     text-align: center;
     align-content: center;
-    
+
 }
 
-.text h2{
+header .text h2 {
     color: white;
     margin-bottom: 10px;
     background: rgba(0, 0, 0, 0.562);
     font-size: 120%;
-    display: block;
     justify-self: center;
-    padding:5px;
-    font-weight: 300;
-    
+    padding: 5px;
+
+
 }
 
-.articulos{
+.articulos {
     background-color: rgb(0, 136, 255);
     display: grid;
-    grid-template-columns: 20% 20% 20% 20%;
+    width: 100%;
+    grid-template-columns: 24% 24% 24% 24%;
     justify-content: center;
-    padding: 7% 5%;
+    padding: 7% 10%;
     gap: 30px;
 }
 
-.articulo{
+.articulo {
     padding: 5px;
     text-align: justify;
 }
 
-.articulo h3{
+.articulo h3 {
     font-size: 80%;
     color: white;
     margin-top: 5px;
 }
 
-.articulo p{
+.articulo p {
     margin-top: 5px;
     font-size: 60%;
     color: white;
     line-height: 1.5;
 }
+
+main {
+    width: 100%;
+}
+
+article .nave {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+article .nave .h2 {
+    text-align: left;
+    width: 100%;
+}
+
+article .nave h2 {
+    font-size: 100%;
+
+}
+
+article .nave span {
+    border-bottom: 3px solid black;
+}
+
+article .nave a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 60%;
+    margin-right: 30px;
+}
+
+.nave .enlaces {
+    text-align: right;
+}
+
+.nave .enlaces .color {
+    color: aqua;
+    border: 2px solid aqua;
+    padding: 4px 8px;
+}
+
+article .images img {
+    width: 100%;
+    height: 100%;
+}
+
+article .images {
+    width: 100%;
+    padding: 0 10%;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-row: 50% 50%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5%;
+}
+
+article .video {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 45% 50%;
+    grid-row: 100%;
+    background-color: rgb(89, 89, 89);
+    padding: 5% 10%;
+    gap: 6%;
+}
+
+article .video img {
+    width: 100%;
+    height: 100%;
+}
+
+article .video .text {
+    display: grid;
+    grid-template-rows: 20% 35% 35% 15%;
+
+}
+
+article .video .text h2 {
+    color: white;
+    font-size: 100%;
+
+}
+
+article .video .text span {
+    border-bottom: 2px solid white;
+}
+
+article .video .text p {
+    font-size: 65%;
+    color: white;
+}
+
+article .video button {
+    width: 25%;
+    height: 80%;
+    background: rgba(95, 95, 95, 0);
+    border: 2px solid black;
+    padding: 5px;
+    font-size: 70%;
+}
+
+.twiter {
+    width: 100%;
+    background-color: aqua;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    padding: 5% 10%;
+}
+
+.twiter .up {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 85% 15%;
+    text-align: center;
+}
+
+.twiter .up h2 {
+    text-align: left;
+    color: white;
+    font-size: 120%;
+
+
+}
+
+.twiter .up .color {
+    border-bottom: 2px solid white;
+}
+
+.twiter .imgUp {
+    text-align: right;
+}
+
+.twiter .low {
+    margin-top: 1%;
+}
+
+.twiter .low p {
+    color: white;
+
+}
+
+aside {
+    width: 100%;
+}
+
+.camara {
+    padding: 5% 10%;
+    background-image: url(../Assest/images/bg_whoIs.png);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.camara h2 {
+    color: white;
+    align-items: center;
+    font-size: 120%;
+}
+
+.camara .up {
+    text-align: left;
+    margin-bottom: 2%;
+}
+
+.camara span {
+    border-bottom: 2px solid white;
+}
+
+.camara .low {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 47.5% 47.5%;
+    grid-template-rows: 50% 50%;
+    gap: 5%;
+}
+
+.camara .low p {
+    font-size: 65%;
+    color: white;
+    text-align: justify;
+}
+
+.camara .low {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 5%;
+}
+
+.camara .low p:last-of-type {
+    margin-top: 4%;
+}
+
+.camara .low .images:last-of-type {
+    margin-top: 4%;
+}
+
+.camara .low .images img {
+    padding-right: 2%;
+}
+
+aside .parrafo {
+    width: 100%;
+    padding: 3% 10%;
+    display: grid;
+    grid-template-rows: 30% 70%;
+}
+
+aside .parrafo .up {
+    display: grid;
+    grid-template-columns: 85% 15%;
+}
+
+aside .parrafo .up h2 {
+    text-align: left;
+    font-size: 120%;
+}
+
+aside .parrafo .up span {
+    border-bottom: 2px solid black;
+}
+
+aside .parrafo .up p {
+    font-size: 400%;
+    text-align: right;
+}
+
+aside .parrafo .low {
+    width: 90%;
+    display: grid;
+    grid-template-rows: 75% 25%;
+}
+
+aside .parrafo .low p {
+    font-size: 90%;
+}
+
+aside .parrafo .low h6 {
+    color: aqua;
+}
+
+aside .formulario {
+    background-image: url(../Assest/images/bg_contact.png);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+    padding: 5% 10%;
+}
+
+.formulario .h2 {
+    color: white;
+    text-align: left;
+    margin-bottom: 3%;
+}
+
+.formulario span {
+    border-bottom: 2px solid white;
+}
+
+aside .formulario .for {
+    display: grid;
+    height: 400px;
+    grid-template-columns: 40% 55%;
+    grid-template-rows: 20% 20% 40% 15%;
+    gap: 5%;
+}
+
+aside .formulario .name {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+
+}
+
+aside input {
+    background: rgba(45, 44, 44, 0);
+    border: 1px solid white;
+    height: 100%;
+}
+
+aside textarea {
+    background: rgba(45, 44, 44, 0);
+    border: 1px solid white;
+    height: 200%;
+    
+}
+
+
+aside .formulario .email {
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+aside .formulario .message {
+    grid-column: span 2;
+    grid-row: 3;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+aside .formulario button {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+aside .formulario .text {
+    grid-column: 2;
+    grid-row: 1;
+    color: white;
+    font-size: 70%;
+    align-content: center;
+}
+
+aside .formulario .info {
+    grid-column: 2;
+    grid-row: 2;
+    color: white;
+    font-size: 100%;
+}
+
+aside label {
+    font-size: 60%;
+    margin-bottom: 1%;
+    color: white;
+}
+
+aside button{
+    width: 80%;
+    background-color: aqua;
+    color: white;
+    border: 1px solid aqua;
+    font-size: 70%;
+}
+
+footer a{
+    text-decoration: none;
+    color: rgb(78, 78, 78);
+    text-align: left;
+    font-size: 70%;
+    
+    
+}
+footer{
+    background-color: rgb(39, 39, 39);
+    color: rgb(78, 78, 78);
+    display: grid;
+    grid-template-columns: 85% 15%;
+    padding: 4% 10%;
+}
+
+footer p{
+    text-align: right;
+}
+
+footer .home{
+    padding: 0 1%;
+    border-right: 1px solid rgb(78, 78, 78);
+    color: rgb(78, 78, 78);
+}
+
+footer .portolio{
+    padding: 0 1%;
+    border-right: 1px solid rgb(78, 78, 78);
+    border-left: 1px  solid rgb(78, 78, 78);
+}
+
+
