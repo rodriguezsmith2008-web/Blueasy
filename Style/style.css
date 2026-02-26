@@ -478,4 +478,756 @@ footer .portolio{
     border-left: 1px  solid rgb(78, 78, 78);
 }
 
+@media (max-width: 1279px) {
+    header {
+        height: 520px;
+    }
 
+    .articulos {
+        grid-template-columns: 22% 22% 22% 22%;
+        padding: 6% 5%;
+        gap: 20px;
+    }
+
+    article .nave {
+        padding: 60px 5%;
+    }
+
+    article .images {
+        padding: 0 5%;
+        grid-template-columns: 24% 24% 24% 24%;
+        gap: 8px;
+    }
+
+    article .video {
+        padding: 5% 5%;
+    }
+
+    .camara {
+        padding: 5% 5%;
+    }
+
+    aside .parrafo {
+        padding: 3% 5%;
+    }
+
+    aside .formulario {
+        padding: 5% 5%;
+    }
+
+    footer {
+        padding: 4% 5%;
+    }
+}
+
+
+@media (max-width: 920px) {
+    header {
+        height: 460px;
+        grid-template-rows: 12% 88%;
+    }
+
+    nav h1 {
+        font-size: 90%;
+    }
+
+    nav a {
+        font-size: 55%;
+        margin-right: 18px;
+    }
+
+    header .text h2 {
+        font-size: 100%;
+    }
+
+    
+    .articulos {
+        grid-template-columns: 45% 45%;
+        padding: 6% 5%;
+        gap: 20px;
+    }
+
+    .articulo h3 {
+        font-size: 75%;
+    }
+
+    .articulo p {
+        font-size: 58%;
+    }
+
+    
+    article .nave {
+        padding: 50px 5%;
+        grid-template-columns: 40% 60%;
+    }
+
+    article .nave a {
+        font-size: 55%;
+        margin-right: 18px;
+    }
+
+    
+    article .images {
+        padding: 0 5%;
+        grid-template-columns: 48% 48%;
+        gap: 8px;
+        margin-bottom: 5%;
+    }
+
+    
+    article .video {
+        grid-template-columns: 1fr;
+        padding: 5% 5%;
+        gap: 30px;
+    }
+
+    article .video img {
+        width: 100%;
+        height: auto;
+        order: -1;
+    }
+
+    article .video .text {
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    article .video .text h2 {
+        font-size: 95%;
+    }
+
+    article .video .text p {
+        font-size: 62%;
+    }
+
+    article .video button {
+        width: 30%;
+        height: 40px;
+    }
+
+    
+    .twiter .up h2 {
+        font-size: 105%;
+    }
+
+    
+    .camara {
+        padding: 5% 5%;
+    }
+
+    .camara h2 {
+        font-size: 105%;
+    }
+
+    .camara .low {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    .camara .low p {
+        font-size: 63%;
+    }
+
+    .camara .low .images {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px !important;
+    }
+
+    .camara .low .images img {
+        padding-right: 0;
+        width: 36px;
+        height: 36px;
+    }
+
+    aside .parrafo {
+        padding: 3% 5%;
+    }
+
+    aside .parrafo .up h2 {
+        font-size: 105%;
+    }
+
+    aside .parrafo .low p {
+        font-size: 85%;
+    }
+
+    
+    aside .formulario {
+        height: auto;
+        padding: 5% 5%;
+        padding-bottom: 8%;
+    }
+
+    aside .formulario .for {
+        height: auto;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    aside .formulario .name {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    aside .formulario .email {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    aside .formulario .message {
+        grid-column: span 2;
+        grid-row: 3;
+    }
+
+    aside .formulario button {
+        grid-column: 1;
+        grid-row: 4;
+        width: 60%;
+    }
+
+    aside .formulario .text {
+        grid-column: 2;
+        grid-row: 4;
+        font-size: 60%;
+    }
+
+    aside .formulario .info {
+        grid-column: span 2;
+        grid-row: 5;
+        font-size: 85%;
+    }
+
+    aside textarea {
+        height: 120px;
+    }
+
+    aside input {
+        height: 35px;
+    }
+
+  
+    footer {
+        padding: 4% 5%;
+    }
+
+    footer a {
+        font-size: 65%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    header {
+        height: 400px;
+        grid-template-rows: 14% 86%;
+    }
+
+    nav {
+        padding: 0 5%;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 6px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    nav .h1 {
+        text-align: center;
+    }
+
+    nav h1 {
+        font-size: 110%;
+    }
+
+    nav .enlaces {
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 50%;
+        margin-right: 10px;
+    }
+
+    header .text h2 {
+        font-size: 90%;
+        padding: 4px 8px;
+    }
+
+    .articulos {
+        grid-template-columns: 46% 46%;
+        padding: 8% 4%;
+        gap: 16px;
+    }
+
+    .articulo h3 {
+        font-size: 72%;
+    }
+
+    .articulo p {
+        font-size: 56%;
+    }
+
+    article .nave {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        padding: 40px 5%;
+        gap: 12px;
+        text-align: center;
+    }
+
+    article .nave .h2 {
+        text-align: center;
+    }
+
+    article .nave .enlaces {
+        text-align: center;
+    }
+
+    article .nave a {
+        font-size: 52%;
+        margin-right: 12px;
+    }
+
+    article .images {
+        padding: 0 4%;
+        grid-template-columns: 48% 48%;
+        gap: 8px;
+        margin-bottom: 5%;
+    }
+
+    article .video {
+        grid-template-columns: 1fr;
+        padding: 6% 5%;
+        gap: 25px;
+    }
+
+    article .video img {
+        width: 100%;
+        height: auto;
+        order: -1;
+    }
+
+    article .video .text {
+        gap: 14px;
+    }
+
+    article .video .text h2 {
+        font-size: 90%;
+    }
+
+    article .video .text p {
+        font-size: 60%;
+    }
+
+    article .video button {
+        width: 35%;
+        height: 38px;
+        font-size: 65%;
+    }
+ 
+    .twiter {
+        padding: 6% 5%;
+    }
+
+    .twiter .up h2 {
+        font-size: 100%;
+    }
+
+    .twiter .low p {
+        font-size: 85%;
+    }
+
+    .camara {
+        padding: 6% 5%;
+    }
+
+    .camara h2 {
+        font-size: 100%;
+    }
+
+    .camara .low {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 4%;
+    }
+
+    .camara .low p {
+        font-size: 62%;
+    }
+
+    .camara .low .images {
+        display: flex !important;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 12px !important;
+    }
+
+    .camara .low .images img {
+        padding-right: 0 !important;
+        width: 32px;
+        height: 32px;
+    }
+
+    aside .parrafo {
+        padding: 5% 5%;
+        grid-template-rows: auto auto;
+        gap: 15px;
+    }
+
+    aside .parrafo .up {
+        grid-template-columns: 75% 25%;
+    }
+
+    aside .parrafo .up h2 {
+        font-size: 100%;
+    }
+
+    aside .parrafo .up p {
+        font-size: 300%;
+    }
+
+    aside .parrafo .low p {
+        font-size: 80%;
+    }
+
+    aside .formulario {
+        height: auto;
+        padding: 6% 5%;
+        padding-bottom: 10%;
+    }
+
+    .formulario .h2 h2 {
+        font-size: 100%;
+    }
+
+    aside .formulario .for {
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 14px;
+    }
+
+    aside .formulario .name {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    aside .formulario .email {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    aside .formulario .message {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    aside .formulario button {
+        grid-column: 1;
+        grid-row: 4;
+        width: 50%;
+        height: 38px;
+    }
+
+    aside .formulario .text {
+        grid-column: 1;
+        grid-row: 5;
+        font-size: 58%;
+    }
+
+    aside .formulario .info {
+        grid-column: 1;
+        grid-row: 6;
+        font-size: 85%;
+    }
+
+    aside textarea {
+        height: 120px;
+    }
+
+    aside input {
+        height: 38px;
+    }
+
+    aside label {
+        font-size: 58%;
+        margin-bottom: 4px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        padding: 5% 5%;
+        gap: 10px;
+    }
+
+    footer p {
+        text-align: left;
+        font-size: 65%;
+    }
+
+    footer a {
+        font-size: 62%;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        height: 360px;
+        grid-template-rows: 18% 82%;
+    }
+
+    nav {
+        padding: 6px 4%;
+        gap: 4px;
+    }
+
+    nav h1 {
+        font-size: 95%;
+    }
+
+    nav a {
+        font-size: 42%;
+        margin-right: 7px;
+    }
+
+    nav .enlaces .color {
+        padding: 3px 5px;
+    }
+
+    header .text h2 {
+        font-size: 78%;
+        padding: 3px 6px;
+    }
+
+    .articulos {
+        grid-template-columns: 90%;
+        padding: 8% 5%;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .articulo {
+        display: grid;
+        grid-template-columns: 20% 80%;
+        grid-template-rows: auto auto;
+        align-items: center;
+        gap: 0 10px;
+    }
+
+    .articulo img {
+        grid-column: 1;
+        grid-row: span 2;
+        width: 100%;
+    }
+
+    .articulo h3 {
+        font-size: 70%;
+        margin-top: 0;
+    }
+
+    .articulo p {
+        font-size: 54%;
+    }
+
+    article .nave {
+        padding: 30px 4%;
+        gap: 10px;
+    }
+
+    article .nave h2 {
+        font-size: 90%;
+    }
+
+    article .nave a {
+        font-size: 46%;
+        margin-right: 8px;
+    }
+
+    article .images {
+        padding: 0 4%;
+        grid-template-columns: 49% 49%;
+        gap: 5px;
+        margin-bottom: 5%;
+    }
+
+    article .video {
+        grid-template-columns: 1fr;
+        padding: 7% 4%;
+        gap: 20px;
+    }
+
+    article .video img {
+        order: -1;
+    }
+
+    article .video .text h2 {
+        font-size: 85%;
+    }
+
+    article .video .text p {
+        font-size: 57%;
+        line-height: 1.5;
+    }
+
+    article .video button {
+        width: 45%;
+        height: 36px;
+        font-size: 60%;
+    }
+
+    .twiter {
+        padding: 7% 4%;
+    }
+
+    .twiter .up {
+        grid-template-columns: 80% 20%;
+    }
+
+    .twiter .up h2 {
+        font-size: 90%;
+    }
+
+    .twiter .up .imgUp img {
+        width: 28px;
+    }
+
+    .twiter .low p {
+        font-size: 75%;
+    }
+
+    .camara {
+        padding: 7% 4%;
+    }
+
+    .camara h2 {
+        font-size: 90%;
+    }
+
+    .camara .low {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 5%;
+    }
+
+    .camara .low p {
+        font-size: 60%;
+        line-height: 1.5;
+    }
+
+    .camara .low .images {
+        display: flex !important;
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 14px;
+        margin-top: 14px !important;
+        align-items: center;
+    }
+
+    .camara .low .images img {
+        display: block !important;
+        visibility: visible !important;
+        padding-right: 0 !important;
+        width: 28px !important;
+        height: 28px !important;
+        flex-shrink: 0;
+    }
+
+    aside .parrafo {
+        padding: 6% 4%;
+        gap: 12px;
+    }
+
+    aside .parrafo .up {
+        grid-template-columns: 70% 30%;
+    }
+
+    aside .parrafo .up h2 {
+        font-size: 90%;
+    }
+
+    aside .parrafo .up p {
+        font-size: 250%;
+    }
+
+    aside .parrafo .low p {
+        font-size: 75%;
+        line-height: 1.6;
+    }
+
+    aside .formulario {
+        padding: 7% 4%;
+        padding-bottom: 12%;
+    }
+
+    .formulario .h2 h2 {
+        font-size: 90%;
+        margin-bottom: 5%;
+    }
+
+    aside .formulario .for {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    aside .formulario .name,
+    aside .formulario .email {
+        grid-column: 1;
+    }
+
+    aside .formulario .message {
+        grid-column: 1;
+    }
+
+    aside .formulario button {
+        width: 55%;
+        height: 36px;
+        font-size: 62%;
+    }
+
+    aside .formulario .text {
+        grid-column: 1;
+        font-size: 56%;
+        line-height: 1.5;
+    }
+
+    aside .formulario .info {
+        grid-column: 1;
+        font-size: 80%;
+    }
+
+    aside input {
+        height: 36px;
+    }
+
+    aside textarea {
+        height: 110px;
+    }
+
+    aside label {
+        font-size: 55%;
+    }
+
+    aside button {
+        font-size: 62%;
+    }
+
+
+    footer {
+        grid-template-columns: 1fr;
+        padding: 6% 4%;
+        gap: 8px;
+    }
+
+    footer a {
+        font-size: 58%;
+    }
+
+    footer p {
+        text-align: left;
+        font-size: 60%;
+    }
+}
